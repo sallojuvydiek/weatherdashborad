@@ -11,169 +11,31 @@
 
 <div class="dashboard">
 
-    <header class="top">
-        <p>Sun, 23 March 2024 | 13:27</p>
+    <h1>🌤️ WeatherNow</h1>
 
-        <form class="search" id="searchForm">
-            <span>⌕</span>
-            <input type="text" id="cityInput"
-                   placeholder="Search for locations">
-            <button type="submit">Search</button>
-        </form>
-    </header>
+    <form id="searchForm">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button type="submit">Search</button>
+    </form>
 
-    <main class="main">
+    <p id="message"></p>
 
-        <div class="left">
+    <section class="current">
+        <h2 id="cityName">Hyderabad</h2>
+        <div id="icon">☀️</div>
+        <h1 id="temperature">32°C</h1>
+        <p id="condition">Sunny</p>
 
-            <section class="current">
-                <h1 id="cityName">New York</h1>
+        <button id="toggle">Switch to °F</button>
 
-                <div class="main-weather">
-                    <span class="big-icon">🌤️</span>
-                    <div>
-                        <h2>23°</h2>
-                        <p>Mostly Sunny</p>
-                    </div>
-                </div>
+        <p>Wind: <span id="wind">12 km/h</span></p>
+        <p>Humidity: <span id="humidity">45%</span></p>
+    </section>
 
-                <div class="hourly">
-                    <div class="hour active">
-                        <p>23°C</p>
-                        <span>🌤️</span>
-                        <small>Now</small>
-                    </div>
-                    <div class="hour">
-                        <p>25°C</p>
-                        <span>🌤️</span>
-                        <small>2 AM</small>
-                    </div>
-                    <div class="hour">
-                        <p>23°C</p>
-                        <span>🌤️</span>
-                        <small>3 AM</small>
-                    </div>
-                    <div class="hour">
-                        <p>27°C</p>
-                        <span>🌤️</span>
-                        <small>4 AM</small>
-                    </div>
-                    <div class="hour">
-                        <p>22°C</p>
-                        <span>🌤️</span>
-                        <small>5 AM</small>
-                    </div>
-                    <div class="hour">
-                        <p>26°C</p>
-                        <span>🌤️</span>
-                        <small>6 AM</small>
-                    </div>
-                </div>
-            </section>
+    <h2>7-Day Forecast</h2>
 
-            <section class="details">
+    <div class="forecast" id="forecast"></div>
 
-                <div class="info">
-                    <p>☀ UV INDEX</p>
-                    <h2>0</h2>
-                    <h3>Low</h3>
-                    <div class="bar"></div>
-                    <small>Low for the rest of the day.</small>
-                </div>
-
-                <div class="info">
-                    <p>☀ SUNRISE</p>
-                    <h2>6:28 AM</h2>
-                    <div class="sun">☀</div>
-                    <small>Sunset: 6:10 PM</small>
-                </div>
-
-                <div class="info">
-                    <p>〰 WIND</p>
-                    <div class="compass">
-                        <span>N</span>
-                        <h2>1</h2>
-                        <small>m/s</small>
-                        <span>S</span>
-                    </div>
-                </div>
-
-                <div class="info">
-                    <p>💧 RAINFALL</p>
-                    <h2>1.8 mm</h2>
-                    <h3>in last hour</h3>
-                    <small>1.2 mm expected in next 24h.</small>
-                </div>
-
-                <div class="info">
-                    <p>♨ FEELS LIKE</p>
-                    <h2>23°</h2>
-                    <small>Similar to the actual temperature.</small>
-                </div>
-
-                <div class="info">
-                    <p>〰 HUMIDITY</p>
-                    <h2>73%</h2>
-                    <small>The dew point is 16° right now.</small>
-                </div>
-
-            </section>
-        </div>
-
-        <div class="right">
-
-            <section class="forecast">
-                <h3>▦ 7-Day Forecasts</h3>
-
-                <div class="forecast-list">
-                    <div class="day">
-                        <p>Mon</p>
-                        <span>🌤️</span>
-                        <h4>28°C</h4>
-                    </div>
-
-                    <div class="day">
-                        <p>Tue</p>
-                        <span>☀️</span>
-                        <h4>30°C</h4>
-                    </div>
-
-                    <div class="day">
-                        <p>Wed</p>
-                        <span>☁️</span>
-                        <h4>28°C</h4>
-                    </div>
-
-                    <div class="day">
-                        <p>Thu</p>
-                        <span>🌤️</span>
-                        <h4>28°C</h4>
-                    </div>
-
-                    <div class="day">
-                        <p>Fri</p>
-                        <span>🌤️</span>
-                        <h4>28°C</h4>
-                    </div>
-
-                    <div class="day">
-                        <p>Sat</p>
-                        <span>☀️</span>
-                        <h4>28°C</h4>
-                    </div>
-                </div>
-            </section>
-
-            <section class="map">
-                <iframe
-                    title="New York weather location map"
-                    src="https://www.openstreetmap.org/export/embed.html?bbox=-74.05%2C40.68%2C-73.85%2C40.82&layer=mapnik&marker=40.7128%2C-74.0060">
-                </iframe>
-                <h2 id="mapCity">New York</h2>
-            </section>
-
-        </div>
-    </main>
 </div>
 
 <script src="script.js"></script>
