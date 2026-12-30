@@ -1,28 +1,61 @@
-# 🌤️ WeatherNow – Weather Dashboard
+# 🌤️ WeatherNow – City Weather Dashboard
 
-A modern and responsive weather dashboard built using HTML, CSS, and JavaScript.
+## 📌 Project Description
+WeatherNow is a simple and responsive weather dashboard developed using HTML, CSS, and JavaScript. It displays current weather information and a 7-day weather forecast using sample data.
 
-## ✨ Features
-- City search interface
-- Current weather display
-- Hourly weather forecast
-- 7-day forecast layout
-- Humidity, wind speed and rainfall details
-- Responsive design
+## 🚀 Features
+- Search for a city by name.
+- Display current weather conditions.
+- Show a 7-day weather forecast.
+- Display weather emojis based on conditions.
+- Switch temperature between Celsius (°C) and Fahrenheit (°F).
+- Display wind speed and humidity.
+- Responsive layout for different screen sizes.
 
 ## 🛠️ Technologies Used
-- HTML5
-- CSS3
-- JavaScript
+- **HTML5** – Creates the webpage structure.
+- **CSS3** – Provides styling and responsive design.
+- **JavaScript** – Handles weather data and dashboard functionality.
 
-## 🚀 How to Run
+## 📂 Project Structure
+```text
+WeatherNow/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## ⚙️ How to Run the Project
 1. Download or clone this repository.
-2. Open the folder in VS Code.
-3. Open `index.html` using Live Server.
+2. Open the project folder in VS Code.
+3. Make sure all three files are in the same folder.
+4. Open `index.html` in your browser.
+5. Enter a city name and click Search.
+6. Click the temperature button to switch between °C and °F.
 
-## 🎯 Objective
-To improve my frontend development skills by creating a modern weather dashboard.
+## 🌡️ Temperature Conversion
+The project uses the following formula to convert Celsius into Fahrenheit:
 
-## 👨‍💻 Developer
+`F = (C × 9/5) + 32`
+
+## 📊 Weather Data
+This project currently uses sample weather data stored in JavaScript. Searching for a city changes the displayed city name; it does not fetch live weather information from an API.
+
+## 🎯 Learning Outcomes
+- Understanding JavaScript objects and arrays.
+- Using DOM manipulation.
+- Creating HTML elements dynamically.
+- Handling form submission and button events.
+- Converting temperature units.
+- Building a responsive weather dashboard.
+
+## 👨‍💻 Developed By
 **Salloju Vydiek Chary**
 
+
+
+---
+
+⭐ Thank you for visiting my WeatherNow project!
