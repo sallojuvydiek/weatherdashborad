@@ -1,60 +1,61 @@
 # 🌤️ WeatherNow – City Weather Dashboard
 
-## 📌 Project Description
-WeatherNow is a simple and responsive weather dashboard developed using HTML, CSS, and JavaScript. It displays current weather information and a 7-day weather forecast using sample data.
+## 📌 About the Project
+WeatherNow is a beginner-friendly weather dashboard created using HTML, CSS, and JavaScript. It displays current weather details and a 7-day weather forecast using sample data.
 
-## 🚀 Features
+## ✨ Features
 - Search for a city by name.
-- Display current weather conditions.
-- Show a 7-day weather forecast.
-- Display weather emojis based on conditions.
-- Switch temperature between Celsius (°C) and Fahrenheit (°F).
+- Display current temperature.
+- Show weather conditions using emojis.
+- Display a 7-day weather forecast.
+- Switch between Celsius (°C) and Fahrenheit (°F).
 - Display wind speed and humidity.
-- Responsive layout for different screen sizes.
+- Responsive design for mobile and desktop.
 
-## 🛠️ Technologies Used
-- **HTML5** – Creates the webpage structure.
-- **CSS3** – Provides styling and responsive design.
-- **JavaScript** – Handles weather data and dashboard functionality.
+## 💻 Technologies Used
+- HTML5
+- CSS3
+- JavaScript
 
-## 📂 Project Structure
+## 📁 Project Structure
 ```text
 WeatherNow/
-│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
 ```
 
-## ⚙️ How to Run the Project
+## ⚙️ How to Run
 1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Make sure all three files are in the same folder.
-4. Open `index.html` in your browser.
-5. Enter a city name and click Search.
-6. Click the temperature button to switch between °C and °F.
+2. Open the folder in Visual Studio Code.
+3. Open `index.html` in your web browser.
+4. Enter a city name in the search box.
+5. Click the temperature button to change °C to °F.
 
 ## 🌡️ Temperature Conversion
-The project uses the following formula to convert Celsius into Fahrenheit:
+The project uses this formula:
 
 `F = (C × 9/5) + 32`
 
 ## 📊 Weather Data
-This project currently uses sample weather data stored in JavaScript. Searching for a city changes the displayed city name; it does not fetch live weather information from an API.
+This project uses sample weather data stored in JavaScript. It does not currently use a live weather API.
 
 ## 🎯 Learning Outcomes
-- Understanding JavaScript objects and arrays.
-- Using DOM manipulation.
-- Creating HTML elements dynamically.
-- Handling form submission and button events.
-- Converting temperature units.
-- Building a responsive weather dashboard.
+- Learned JavaScript objects and arrays.
+- Practiced DOM manipulation.
+- Learned to create HTML elements dynamically.
+- Used JavaScript event listeners.
+- Implemented temperature conversion.
+- Improved frontend development skills.
 
-## 👨‍💻 Developed By
+## 👨‍💻 Developer
 **Salloju Vydiek Chary**
 
+CSE (Data Science) Student
 
+## 📌 Internship Task
+**Week 2 – Rendering Weather Data with JavaScript**
 
 ---
 
